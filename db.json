@@ -1,0 +1,344 @@
+{
+  "applications": [
+    {
+      "id": 1,
+      "code": "APP-2026-001",
+      "customer": {
+        "id": 1,
+        "name": "Nguyễn Văn An",
+        "email": "an.nguyen@example.com"
+      },
+      "product": {
+        "id": 1,
+        "code": "LIFE",
+        "name": "Bảo hiểm nhân thọ"
+      },
+      "premium": 12000000,
+      "createdDate": "2026-11-18",
+      "status": "Approved"
+    },
+    {
+      "id": 2,
+      "code": "APP-2026-002",
+      "customer": {
+        "id": 2,
+        "name": "Trần Thị Bình",
+        "email": "binh.tran@example.com"
+      },
+      "product": {
+        "id": 2,
+        "code": "HEALTH",
+        "name": "Bảo hiểm sức khỏe"
+      },
+      "premium": 5500000,
+      "createdDate": "2026-10-05",
+      "status": "Approved"
+    },
+    {
+      "id": 3,
+      "code": "APP-2026-003",
+      "customer": {
+        "id": 3,
+        "name": "Lê Hoàng Minh",
+        "email": "minh.le@example.com"
+      },
+      "product": {
+        "id": 3,
+        "code": "CAR",
+        "name": "Bảo hiểm ô tô"
+      },
+      "premium": 8200000,
+      "createdDate": "2026-12-15",
+      "status": "Submitted"
+    },
+    {
+      "id": 4,
+      "code": "APP-2026-004",
+      "customer": {
+        "id": 4,
+        "name": "Phạm Thu Hà",
+        "email": "ha.pham@example.com"
+      },
+      "product": {
+        "id": 4,
+        "code": "TRAVEL",
+        "name": "Bảo hiểm du lịch"
+      },
+      "premium": 950000,
+      "createdDate": "2026-12-20",
+      "status": "Draft"
+    },
+    {
+      "id": 5,
+      "code": "APP-2026-005",
+      "customer": {
+        "id": 5,
+        "name": "Võ Minh Tuấn",
+        "email": "tuan.vo@example.com"
+      },
+      "product": {
+        "id": 5,
+        "code": "HOME",
+        "name": "Bảo hiểm nhà ở"
+      },
+      "premium": 3600000,
+      "createdDate": "2026-11-02",
+      "status": "Submitted"
+    },
+    {
+      "id": 6,
+      "code": "APP-2026-006",
+      "customer": {
+        "id": 1,
+        "name": "Nguyễn Văn An",
+        "email": "an.nguyen@example.com"
+      },
+      "product": {
+        "id": 3,
+        "code": "CAR",
+        "name": "Bảo hiểm ô tô"
+      },
+      "premium": 7800000,
+      "createdDate": "2026-12-10",
+      "status": "Submitted"
+    },
+    {
+      "id": 7,
+      "code": "APP-2026-007",
+      "customer": {
+        "id": 6,
+        "name": "Đặng Ngọc Lan",
+        "email": "lan.dang@example.com"
+      },
+      "product": {
+        "id": 2,
+        "code": "HEALTH",
+        "name": "Bảo hiểm sức khỏe"
+      },
+      "premium": 6100000,
+      "createdDate": "2026-10-22",
+      "status": "Approved"
+    },
+    {
+      "id": 8,
+      "code": "APP-2026-008",
+      "customer": {
+        "id": 7,
+        "name": "Bùi Quốc Huy",
+        "email": "huy.bui@example.com"
+      },
+      "product": {
+        "id": 1,
+        "code": "LIFE",
+        "name": "Bảo hiểm nhân thọ"
+      },
+      "premium": 15000000,
+      "createdDate": "2026-12-18",
+      "status": "Draft"
+    },
+    {
+      "id": 9,
+      "code": "APP-2026-009",
+      "customer": {
+        "id": 8,
+        "name": "Hoàng Thị Mai",
+        "email": "mai.hoang@example.com"
+      },
+      "product": {
+        "id": 4,
+        "code": "TRAVEL",
+        "name": "Bảo hiểm du lịch"
+      },
+      "premium": 1200000,
+      "createdDate": "2026-12-15",
+      "status": "Submitted"
+    },
+    {
+      "id": 10,
+      "code": "APP-2026-010",
+      "customer": {
+        "id": 9,
+        "name": "Huỳnh Gia Bảo",
+        "email": "bao.huynh@example.com"
+      },
+      "product": {
+        "id": 5,
+        "code": "HOME",
+        "name": "Bảo hiểm nhà ở"
+      },
+      "premium": 4300000,
+      "createdDate": "2026-09-28",
+      "status": "Approved"
+    },
+    {
+      "id": 11,
+      "code": "APP-2026-011",
+      "customer": {
+        "id": 10,
+        "name": "Đỗ Khánh Linh",
+        "email": "linh.do@example.com"
+      },
+      "product": {
+        "id": 2,
+        "code": "HEALTH",
+        "name": "Bảo hiểm sức khỏe"
+      },
+      "premium": 4900000,
+      "createdDate": "2026-11-25",
+      "status": "Submitted"
+    },
+    {
+      "id": 12,
+      "code": "APP-2026-012",
+      "customer": {
+        "id": 3,
+        "name": "Lê Hoàng Minh",
+        "email": "minh.le@example.com"
+      },
+      "product": {
+        "id": 1,
+        "code": "LIFE",
+        "name": "Bảo hiểm nhân thọ"
+      },
+      "premium": 18000000,
+      "createdDate": "2026-12-21",
+      "status": "Draft"
+    },
+    {
+      "id": 13,
+      "code": "APP-2026-013",
+      "customer": {
+        "id": 2,
+        "name": "Trần Thị Bình",
+        "email": "binh.tran@example.com"
+      },
+      "product": {
+        "id": 5,
+        "code": "HOME",
+        "name": "Bảo hiểm nhà ở"
+      },
+      "premium": 3900000,
+      "createdDate": "2026-12-03",
+      "status": "Submitted"
+    },
+    {
+      "id": 14,
+      "code": "APP-2026-014",
+      "customer": {
+        "id": 5,
+        "name": "Võ Minh Tuấn",
+        "email": "tuan.vo@example.com"
+      },
+      "product": {
+        "id": 3,
+        "code": "CAR",
+        "name": "Bảo hiểm ô tô"
+      },
+      "premium": 9100000,
+      "createdDate": "2026-10-14",
+      "status": "Approved"
+    },
+    {
+      "id": 15,
+      "code": "APP-2026-015",
+      "customer": {
+        "id": 6,
+        "name": "Đặng Ngọc Lan",
+        "email": "lan.dang@example.com"
+      },
+      "product": {
+        "id": 4,
+        "code": "TRAVEL",
+        "name": "Bảo hiểm du lịch"
+      },
+      "premium": 1500000,
+      "createdDate": "2026-12-22",
+      "status": "Draft"
+    },
+    {
+      "id": 16,
+      "code": "APP-2026-016",
+      "customer": {
+        "id": 4,
+        "name": "Phạm Thu Hà",
+        "email": "ha.pham@example.com"
+      },
+      "product": {
+        "id": 2,
+        "code": "HEALTH",
+        "name": "Bảo hiểm sức khỏe"
+      },
+      "premium": 5200000,
+      "createdDate": "2026-11-11",
+      "status": "Submitted"
+    },
+    {
+      "id": 17,
+      "code": "APP-2026-017",
+      "customer": {
+        "id": 7,
+        "name": "Bùi Quốc Huy",
+        "email": "huy.bui@example.com"
+      },
+      "product": {
+        "id": 3,
+        "code": "CAR",
+        "name": "Bảo hiểm ô tô"
+      },
+      "premium": 7400000,
+      "createdDate": "2026-11-30",
+      "status": "Approved"
+    },
+    {
+      "id": 18,
+      "code": "APP-2026-018",
+      "customer": {
+        "id": 8,
+        "name": "Hoàng Thị Mai",
+        "email": "mai.hoang@example.com"
+      },
+      "product": {
+        "id": 1,
+        "code": "LIFE",
+        "name": "Bảo hiểm nhân thọ"
+      },
+      "premium": 13500000,
+      "createdDate": "2026-12-08",
+      "status": "Submitted"
+    },
+    {
+      "id": 19,
+      "code": "APP-2026-019",
+      "customer": {
+        "id": 9,
+        "name": "Huỳnh Gia Bảo",
+        "email": "bao.huynh@example.com"
+      },
+      "product": {
+        "id": 4,
+        "code": "TRAVEL",
+        "name": "Bảo hiểm du lịch"
+      },
+      "premium": 1100000,
+      "createdDate": "2026-12-19",
+      "status": "Draft"
+    },
+    {
+      "id": 20,
+      "code": "APP-2026-020",
+      "customer": {
+        "id": 10,
+        "name": "Đỗ Khánh Linh",
+        "email": "linh.do@example.com"
+      },
+      "product": {
+        "id": 5,
+        "code": "HOME",
+        "name": "Bảo hiểm nhà ở"
+      },
+      "premium": 4700000,
+      "createdDate": "2026-12-12",
+      "status": "Draft"
+    }
+  ]
+}
